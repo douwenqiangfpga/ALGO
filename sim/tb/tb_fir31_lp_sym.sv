@@ -32,7 +32,7 @@ module tb_fir31_lp_sym;
         .TAPS       (32),
         .ACC_W      (40),
         .OUT_W      (OUT_W),
-        .OUT_SHIFT_R(0),
+        .OUT_SHIFT_R(17),
         .DO_ROUND   (1),
         .DO_SAT     (1)
     ) dut (

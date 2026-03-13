@@ -4,7 +4,7 @@ module fir31_lp_sym #(
     parameter integer TAPS        = 32,   // 31阶 FIR = 32 taps
     parameter integer ACC_W       = 40,
     parameter integer OUT_W       = 24,
-    parameter integer OUT_SHIFT_R = 0,
+    parameter integer OUT_SHIFT_R = 17,
     parameter integer DO_ROUND    = 1,
     parameter integer DO_SAT      = 1
 )(
